@@ -1,0 +1,6 @@
+﻿Name,Quantity,Component
+"U4-DC-Motors-L293D-Simulation",1," Arduino Uno R3"
+"U1, U2",2," H-bridge Motor Driver"
+"Mm1, Mm4, Mm2, Mm3",4," DC Motor"
+"SERVO1",1,"Positional Micro Servo"
+"PING1",1," Ultrasonic Distance Sensor"
