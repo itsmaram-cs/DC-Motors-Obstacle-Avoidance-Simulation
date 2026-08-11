@@ -44,3 +44,9 @@ When the ultrasonic sensor detects an obstacle at a distance of 10 cm or less:
 - Dazzling Juttuli.pdf - Circuit schematic
 - bom.csv - Bill of materials
 - circuits.tin.png - Tinkercad simulation screenshot
+
+## Simulation Demo
+
+A short demonstration of the complete simulation, including motor movement and obstacle detection.
+
+[▶ Watch Simulation Demo](simulation-demo.mp4)
